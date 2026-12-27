@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/devansh302/dsa/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/devansh302/dsa/tree/master/1903-largest-odd-number-in-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/devansh302/dsa/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [3894-traffic-signal-color](https://github.com/devansh302/dsa/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/devansh302/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/devansh302/dsa/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1903-largest-odd-number-in-string](https://github.com/devansh302/dsa/tree/master/1903-largest-odd-number-in-string) |
+| [3894-traffic-signal-color](https://github.com/devansh302/dsa/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/devansh302/dsa/tree/master/0067-add-binary) |
 | [0832-flipping-an-image](https://github.com/devansh302/dsa/tree/master/0832-flipping-an-image) |
 | [1929-concatenation-of-array](https://github.com/devansh302/dsa/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/devansh302/dsa/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
