@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/devansh302/dsa/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/devansh302/dsa/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/devansh302/dsa/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/devansh302/dsa/tree/master/0231-power-of-two) |
 | [1248-count-number-of-nice-subarrays](https://github.com/devansh302/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/devansh302/dsa/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1903-largest-odd-number-in-string](https://github.com/devansh302/dsa/tree/master/1903-largest-odd-number-in-string) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/devansh302/dsa/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/devansh302/dsa/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/devansh302/dsa/tree/master/0389-find-the-difference) |
 | [0832-flipping-an-image](https://github.com/devansh302/dsa/tree/master/0832-flipping-an-image) |
 ## Simulation
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/devansh302/dsa/tree/master/0044-wildcard-matching) |
 | [0203-remove-linked-list-elements](https://github.com/devansh302/dsa/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/devansh302/dsa/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/devansh302/dsa/tree/master/0231-power-of-two) |
 ## Backtracking
 |  |
 | ------- |
