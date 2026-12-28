@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/devansh302/dsa/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1929-concatenation-of-array](https://github.com/devansh302/dsa/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/devansh302/dsa/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/devansh302/dsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/devansh302/dsa/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/devansh302/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/devansh302/dsa/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/devansh302/dsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Recursion
 |  |
 | ------- |
