@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/devansh302/dsa/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/devansh302/dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/devansh302/dsa/tree/master/0242-valid-anagram) |
+| [0282-expression-add-operators](https://github.com/devansh302/dsa/tree/master/0282-expression-add-operators) |
 | [0344-reverse-string](https://github.com/devansh302/dsa/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/devansh302/dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/devansh302/dsa/tree/master/0389-find-the-difference) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/devansh302/dsa/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/devansh302/dsa/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/devansh302/dsa/tree/master/0231-power-of-two) |
+| [0282-expression-add-operators](https://github.com/devansh302/dsa/tree/master/0282-expression-add-operators) |
 | [1248-count-number-of-nice-subarrays](https://github.com/devansh302/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/devansh302/dsa/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1903-largest-odd-number-in-string](https://github.com/devansh302/dsa/tree/master/1903-largest-odd-number-in-string) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0077-combinations](https://github.com/devansh302/dsa/tree/master/0077-combinations) |
+| [0282-expression-add-operators](https://github.com/devansh302/dsa/tree/master/0282-expression-add-operators) |
 ## Linked List
 |  |
 | ------- |
