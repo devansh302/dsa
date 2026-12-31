@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/devansh302/dsa/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1903-largest-odd-number-in-string](https://github.com/devansh302/dsa/tree/master/1903-largest-odd-number-in-string) |
 | [3894-traffic-signal-color](https://github.com/devansh302/dsa/tree/master/3894-traffic-signal-color) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/devansh302/dsa/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Greedy
 |  |
 | ------- |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/devansh302/dsa/tree/master/0135-candy) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/devansh302/dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1903-largest-odd-number-in-string](https://github.com/devansh302/dsa/tree/master/1903-largest-odd-number-in-string) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/devansh302/dsa/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Trie
 |  |
 | ------- |
