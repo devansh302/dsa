@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/devansh302/dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/devansh302/dsa/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/devansh302/dsa/tree/master/0392-is-subsequence) |
+| [0402-remove-k-digits](https://github.com/devansh302/dsa/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/devansh302/dsa/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/devansh302/dsa/tree/master/0451-sort-characters-by-frequency) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/devansh302/dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/devansh302/dsa/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/devansh302/dsa/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/devansh302/dsa/tree/master/0232-implement-queue-using-stacks) |
+| [0402-remove-k-digits](https://github.com/devansh302/dsa/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/devansh302/dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/devansh302/dsa/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/devansh302/dsa/tree/master/0735-asteroid-collision) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/devansh302/dsa/tree/master/0044-wildcard-matching) |
 | [0135-candy](https://github.com/devansh302/dsa/tree/master/0135-candy) |
+| [0402-remove-k-digits](https://github.com/devansh302/dsa/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/devansh302/dsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1903-largest-odd-number-in-string](https://github.com/devansh302/dsa/tree/master/1903-largest-odd-number-in-string) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/devansh302/dsa/tree/master/4000-largest-integer-with-given-digit-sum) |
@@ -304,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/devansh302/dsa/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/devansh302/dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/devansh302/dsa/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/devansh302/dsa/tree/master/0907-sum-of-subarray-minimums) |
