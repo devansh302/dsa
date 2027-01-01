@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/devansh302/dsa/tree/master/0014-longest-common-prefix) |
+| [0037-sudoku-solver](https://github.com/devansh302/dsa/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/devansh302/dsa/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/devansh302/dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/devansh302/dsa/tree/master/0085-maximal-rectangle) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/devansh302/dsa/tree/master/0037-sudoku-solver) |
 | [0085-maximal-rectangle](https://github.com/devansh302/dsa/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/devansh302/dsa/tree/master/0240-search-a-2d-matrix-ii) |
 | [0832-flipping-an-image](https://github.com/devansh302/dsa/tree/master/0832-flipping-an-image) |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/devansh302/dsa/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/devansh302/dsa/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0037-sudoku-solver](https://github.com/devansh302/dsa/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/devansh302/dsa/tree/master/0076-minimum-window-substring) |
 | [0205-isomorphic-strings](https://github.com/devansh302/dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/devansh302/dsa/tree/master/0242-valid-anagram) |
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/devansh302/dsa/tree/master/0037-sudoku-solver) |
 | [0077-combinations](https://github.com/devansh302/dsa/tree/master/0077-combinations) |
 | [0282-expression-add-operators](https://github.com/devansh302/dsa/tree/master/0282-expression-add-operators) |
 ## Linked List
@@ -349,4 +353,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/devansh302/dsa/tree/master/0278-first-bad-version) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/devansh302/dsa/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/devansh302/dsa/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
