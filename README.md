@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/devansh302/dsa/tree/master/0014-longest-common-prefix) |
+| [0042-trapping-rain-water](https://github.com/devansh302/dsa/tree/master/0042-trapping-rain-water) |
 | [0135-candy](https://github.com/devansh302/dsa/tree/master/0135-candy) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/devansh302/dsa/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/devansh302/dsa/tree/master/0240-search-a-2d-matrix-ii) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/devansh302/dsa/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/devansh302/dsa/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/devansh302/dsa/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/devansh302/dsa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/devansh302/dsa/tree/master/0145-binary-tree-postorder-traversal) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/devansh302/dsa/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/devansh302/dsa/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/devansh302/dsa/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/devansh302/dsa/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/devansh302/dsa/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/devansh302/dsa/tree/master/0151-reverse-words-in-a-string) |
@@ -191,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/devansh302/dsa/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/devansh302/dsa/tree/master/0010-regular-expression-matching) |
+| [0042-trapping-rain-water](https://github.com/devansh302/dsa/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/devansh302/dsa/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/devansh302/dsa/tree/master/0072-edit-distance) |
 | [0392-is-subsequence](https://github.com/devansh302/dsa/tree/master/0392-is-subsequence) |
@@ -309,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/devansh302/dsa/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/devansh302/dsa/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/devansh302/dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/devansh302/dsa/tree/master/0503-next-greater-element-ii) |
